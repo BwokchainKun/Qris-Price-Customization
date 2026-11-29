@@ -3,9 +3,11 @@
 A WebAssembly-based QRIS (QR Code Indonesian Standard) string generator for customizing payment amounts directly in the browser.  
 The core logic is written in C and compiled to WebAssembly (WASM) with JavaScript glue code, enabling fast QRIS string manipulation on the client side.
 
+Implementation Example : https://qris.narakun.my.id
 
 
-## 🚀 Features
+
+##  Features
 
 - Generate dynamic QRIS strings with custom payment amounts
 - Built in C and compiled to WebAssembly (WASM) using Emscripten
@@ -15,7 +17,7 @@ The core logic is written in C and compiled to WebAssembly (WASM) with JavaScrip
 
 ---
 
-## 🧩 Installation
+## Installation
 
 ### Option 1: Install via npm
 
@@ -31,7 +33,7 @@ import Module from 'https://unpkg.com/npm-qris-web/qris.js';
 
 ---
 
-## ⚡ Usage
+##  Usage
 
 ### Using npm (with bundler)
 
@@ -79,7 +81,7 @@ import Module from 'npm-qris-web/qris.js';
 
 ---
 
-## 💡 How it works
+##  How it works
 
 - The core logic is written in C and compiled to WebAssembly (`qris.wasm`) and JavaScript glue code (`qris.js`) using Emscripten.
 - You must initialize the module by calling `Module()` before using any function.
@@ -87,7 +89,7 @@ import Module from 'npm-qris-web/qris.js';
 
 ---
 
-## 📄 API
+## Structure
 
 ### `generate_qris(qris_string, price)`
 
@@ -99,7 +101,7 @@ import Module from 'npm-qris-web/qris.js';
 
 ---
 
-## 🛠️ Development & Build
+## Development & Build
 
 If you want to build or modify:
 
@@ -116,7 +118,7 @@ npm install
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome! Please open issues or submit pull requests.  
 If you find bugs or want new features, feel free to discuss.
